@@ -21,6 +21,9 @@ I have built multiple deployed projects using modern JavaScript frameworks and b
 
 ### 🚀 Projects
 
+- **DevConnect** – collabrating platform for the developers  
+  🔗 https://devconnect101.vercel.app/
+
 - **MessMate** – A mess and food management web application  
   🔗 https://messmate111.vercel.app/
 
